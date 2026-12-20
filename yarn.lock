@@ -7272,13 +7272,10 @@ rc@^1.0.1, rc@^1.1.6, rc@^1.2.7:
     minimist "^1.2.0"
     strip-json-comments "~2.0.1"
 
-react-animate-height@^2.0.8:
-  version "2.0.8"
-  resolved "https://registry.yarnpkg.com/react-animate-height/-/react-animate-height-2.0.8.tgz#fe1d8188a6e40b68790e396131de821294ef1ba2"
-  integrity sha512-eDOAmaOBKPj4YgkIL6Ma9uaahqK7m59OZBB9adPrIggdV2tjD+xUQMnuwYjZuhiZjg92QUKTCLUH85iw/OJBzw==
-  dependencies:
-    classnames "^2.2.5"
-    prop-types "^15.6.1"
+react-animate-height@^3.0.0:
+  version "3.3.0"
+  resolved "https://registry.yarnpkg.com/react-animate-height/-/react-animate-height-3.3.0.tgz#1c35c8e31f8420a8d3a57bc89cfe4114d04e387f"
+  integrity sha512-+Rds4BrfXB/RjHLmMsfE6xwaTkz0BZf/cpc3HHC+zD9af+awjyZCS14aRrYpQDjOYQlSMzejozuy/fNrIu9V/g==
 
 react-dev-utils@^4.2.1:
   version "4.2.3"
